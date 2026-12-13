@@ -1,0 +1,47 @@
+# ==========================================
+# RETAIL DEMAND AND INVENTORY INTELLIGENCE
+# Required Python Libraries
+# ==========================================
+
+# Data manipulation and analysis
+pandas
+numpy
+
+# Data visualization
+matplotlib
+
+# Machine Learning algorithms and evaluation
+scikit-learn
+
+# Advanced machine learning algorithm
+xgboost
+
+# Jupyter Notebook environment
+jupyter
+notebook
+
+# ==========================================
+# MACHINE LEARNING ALGORITHMS USED
+# ==========================================
+
+# 1. Linear Regression
+# Used as a baseline model for demand prediction.
+
+# 2. Random Forest Regressor
+# Used to predict product demand by combining multiple decision trees.
+
+# 3. XGBoost Regressor
+# Used as an advanced boosting algorithm for demand forecasting.
+
+# ==========================================
+# MODEL EVALUATION METRICS
+# ==========================================
+
+# Mean Absolute Error (MAE)
+# Measures the average absolute prediction error.
+
+# Root Mean Squared Error (RMSE)
+# Measures prediction error while penalizing larger errors.
+
+# R-squared (R2)
+# Measures how well the model explains variations in the target variable.
